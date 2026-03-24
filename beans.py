@@ -1,10 +1,10 @@
 import streamlit as st
 import numpy as np
-from matplotlib import pyplot as plt
-from pandas import read_csv
 import pandas as pd
-import seaborn as sns
+from pandas import read_csv
 from pandas.plotting import scatter_matrix
+import seaborn as sns
+from matplotlib import pyplot as plt
 
 st.sidebar.title("Statistiques descriptives:")
 menu = st.sidebar.selectbox("Navigation", ['Les données','Peek at the data','Statistiques','Corrélation','Visualisation','Rapport'])
